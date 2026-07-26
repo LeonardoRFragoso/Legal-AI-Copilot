@@ -105,7 +105,7 @@ O Legal AI Copilot MVP foi submetido a uma auditoria completa por execução rea
 ### 1. Configurar API Key
 ```bash
 cd backend
-export OPENAI_API_KEY="***REMOVED***"
+export OPENAI_API_KEY="your-openai-api-key-here"
 ```
 
 ### 2. Iniciar Backend
